@@ -4,6 +4,8 @@ FKPark is a web-based parking management system for the Faculty of Computing (FK
 
 Built with PHP and MySQL/MariaDB as a Web Engineering group project.
 
+🔗 **Live demo:** https://fkpark.infinityfreeapp.com
+
 ---
 
 ## Features
@@ -75,6 +77,7 @@ Security basics included: bcrypt password hashing (`password_hash`), role-based 
 fkpark/
 ├── fkpark.sql                 # Database schema + sample data
 └── fkpark/                    # Web root (put this in htdocs)
+    ├── index.php              # Redirects to login.php
     ├── db.php                 # Database connection settings
     ├── login.php / logout.php
     ├── dashboard_admin.php    # Admin
@@ -127,7 +130,7 @@ fkpark/
    $pass   = "";
    $dbname = "fkpark";
    ```
-6. Open `http://localhost/fkpark/login.php`.
+6. Open `http://localhost/fkpark/`.
 
 ### Sample accounts
 
@@ -154,10 +157,12 @@ $PUBLIC_BASE_URL = 'http://192.168.0.10/fkpark';
 Before hosting this online:
 
 - Update `db.php` with the host's database credentials (don't use `root` with no password).
-- Replace the hardcoded `http://localhost` base URL in `student_summon.php` and set `$PUBLIC_BASE_URL` in `create_summon.php` to the live domain, so QR codes point to the right place.
-- Turn off `display_errors` in production.
+- Turn off `display_errors` in production (add `ini_set('display_errors', 0);` at the top of `db.php`).
 - Remove `test_status.php` (debug script).
 - Use HTTPS — QR links and logins should not go over plain HTTP.
+- Never commit `db.php` with your real database password.
+
+The live demo is hosted on [InfinityFree](https://infinityfree.com) (free PHP + MySQL hosting).
 
 ---
 
@@ -167,6 +172,7 @@ Web Engineering group project, Faculty of Computing, UMPSA.
 
 - Akmal Arif bin Mahazan — [@akmalmahazan](https://github.com/akmalmahazan)
 - Muhammad Adam Afiq bin Abd. Ghani — [@KepokLeko27](https://github.com/KepokLeko27)
+- Muhammad Danial Hakimi bin Mohd Saad — [@denn-12](https://github.com/denn-12)
 
 ---
 
