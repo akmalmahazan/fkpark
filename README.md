@@ -172,6 +172,7 @@ Web Engineering group project, Faculty of Computing, UMPSA.
 
 - Akmal Arif bin Mahazan — [@akmalmahazan](https://github.com/akmalmahazan)
 - Muhammad Adam Afiq bin Abd. Ghani — [@KepokLeko27](https://github.com/KepokLeko27)
+- Muhammad Danial Hakimi bin Mohd Saad — [@denn-12](https://github.com/denn-12)
 
 ---
 
