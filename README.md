@@ -166,6 +166,7 @@ Before hosting this online:
 Web Engineering group project, Faculty of Computing, UMPSA.
 
 - Akmal Arif bin Mahazan — [@akmalmahazan](https://github.com/akmalmahazan)
+- Muhammad Adam Afiq bin Abd. Ghani — [@KepokLeko27](https://github.com/KepokLeko27)
 
 ---
 
